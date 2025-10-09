@@ -40,6 +40,12 @@
                             <scale>0.001 0.001 0.001</scale>
                         </mesh>
                     </geometry>
+                    <material>
+                        <ambient>0.76 0.60 0.42 1</ambient>   <!-- 环境光颜色 -->
+                        <diffuse>0.76 0.60 0.42 1</diffuse>   <!-- 漫反射颜色 -->
+                        <specular>0.2 0.2 0.2 1</specular>    <!-- 高光 -->
+                        <emissive>0 0 0 1</emissive>          <!-- 自发光（通常为0） -->
+                    </material>
                 </visual>
                 <collision name='collision'>
                     <geometry>
